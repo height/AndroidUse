@@ -1,0 +1,14 @@
+README.md
+  h_1341f209ce3581 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "065d94ea778961d143de84c76574fae90da7c890",
+  "prompts": {},
+  "humans": {
+    "h_1341f209ce3581": {
+      "author": "linkjun <pk.link@163.com>"
+    }
+  }
+}
